@@ -6,6 +6,8 @@
 
 - The client version that could access the store (`compat_client_version`).
 
+- The name of the store (`store_name`).
+
 - The names of store owners (`store_owners`).
 
 - The store's brief description (`store_description`).

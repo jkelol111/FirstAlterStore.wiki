@@ -2,19 +2,19 @@
 
 ### What does this file do?
 
-`ALTERSTORE.json` is the file that gets read by the client during the first time the repository is added to the client, or during repository refreshes. It shows:
+`ALTERSTORE.json` is the file that gets read by the client during the first time a store is added to the client, or during store refreshes. It shows:
 
-- The client version that could access the repository (`compat_client_version`).
+- The client version that could access the store (`compat_client_version`).
 
-- The names of repository owners (`store_owners`).
+- The names of store owners (`store_owners`).
 
-- The repository's brief description (`store_description`).
+- The store's brief description (`store_description`).
 
-- The types of restricted components that exist inside the repository (`store_restricted`).
+- The types of restricted components that exist inside the store (`store_restricted`).
 
 It is (obviously) a JSON file.
 
-### Documentation
+### Fields documentation
 
 **`compat_client_version`**
 
@@ -22,16 +22,25 @@ Type: String
 
 Compatible values: "v1"
 
-Description: The client version that could access the repository.
+Description: The client version that could access the store.
 
 Example: "v1"
+
+
+**`store_name`**
+
+Type: String
+
+Description: The name of the store.
+
+Example: "iAKStore"
 
 
 **`store_owners`**
 
 Type: Array
 
-Description: The names of repository owners.
+Description: The names of store owners.
 
 Example: ["jkelol111", "bhackersmod", "someone2"]
 
@@ -40,7 +49,7 @@ Example: ["jkelol111", "bhackersmod", "someone2"]
 
 Type: String
 
-Description: The repository's brief description.
+Description: The store's brief description.
 
 Example: "Homebrew apps for your KaiOS phones."
 
@@ -51,6 +60,6 @@ Type: Array
 
 Compatible values: "ads", "non_free_net", "non_free_apps", "undetermined_license"
 
-Description: The types of restricted components that exist inside the repository.
+Description: The types of restricted components that exist inside the store.
 
 Example: ["non_free_net", "ads"]
